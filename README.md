@@ -1,6 +1,6 @@
 # Awesome ColdFusion with stars
 
-A curated list of awesome ColdFusion frameworks, libraries and software. Inspired by [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,034 | 🐛 51 | 📅 2026-11-26.
+A curated list of awesome ColdFusion frameworks, libraries and software. Inspired by [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,034 | 🐛 52 | 📅 2026-11-26.
 
 Pull requests very welcome.
 
@@ -37,7 +37,7 @@ Pull requests very welcome.
 
 * [MXUnit](https://github.com/mxunit/mxunit) ⭐ 87 | 🐛 19 | 🌐 ColdFusion | 📅 2019-11-20 - xUnit style unit testing framework
 * [CFSelenium](https://github.com/teamcfadvance/CFSelenium) ⭐ 81 | 🐛 7 | 🌐 ColdFusion | 📅 2020-11-26 - A native Selenium RC binding for ColdFusion
-* [TestBox](https://github.com/Ortus-Solutions/TestBox) ⭐ 73 | 🐛 7 | 🌐 ColdFusion | 📅 2026-11-01 - BDD style unit testing framework
+* [TestBox](https://github.com/Ortus-Solutions/TestBox) ⭐ 73 | 🐛 8 | 🌐 ColdFusion | 📅 2026-12-02 - BDD style unit testing framework
 * [mxunit-watch](https://github.com/atuttle/mxunit-watch) ⭐ 13 | 🐛 2 | 🌐 JavaScript | 📅 2021-05-07 - watch a directory for file changes (.cfc, .cfm, .xml) to trigger mxunit test suite full run, displaying results in the console
 * [MockBox](https://testbox.ortusbooks.com/mocking/mockbox) - The ColdFusion Mocking/Stubbing Framework
 
@@ -49,8 +49,8 @@ Pull requests very welcome.
 
 ## CMS
 
-* [ContentBox](https://github.com/Ortus-Solutions/ContentBox) ⭐ 125 | 🐛 2 | 🌐 ColdFusion | 📅 2026-11-20 - A powerful modular content management engine
-* [Preside CMS](https://github.com/pixl8/Preside-CMS) ⭐ 75 | 🐛 71 | 🌐 ColdFusion | 📅 2026-11-30 - an open source CMS for the Railo language
+* [ContentBox](https://github.com/Ortus-Solutions/ContentBox) ⭐ 125 | 🐛 3 | 🌐 ColdFusion | 📅 2026-12-01 - A powerful modular content management engine
+* [Preside CMS](https://github.com/pixl8/Preside-CMS) ⭐ 75 | 🐛 71 | 🌐 ColdFusion | 📅 2026-12-02 - an open source CMS for the Railo language
 * [FarCry CMS](https://github.com/farcrycore/plugin-farcrycms) ⭐ 7 | 🐛 0 | 🌐 ColdFusion | 📅 2017-02-14
 * [CONTENS CMS](http://www.contens.com/) - Professional Content Management
 * [Mura](https://www.murasoftware.com/)
@@ -71,7 +71,7 @@ Pull requests very welcome.
 
 ## Other Libraries
 
-* [BugLogHQ](https://github.com/oarevalo/BugLogHQ) ⭐ 152 | 🐛 34 | 🌐 ColdFusion | 📅 2021-08-19 - Exception Tracking
+* [BugLogHQ](https://github.com/oarevalo/BugLogHQ) ⭐ 153 | 🐛 34 | 🌐 ColdFusion | 📅 2021-08-19 - Exception Tracking
 * [cfpayment](https://github.com/ghidinelli/cfpayment) ⭐ 91 | 🐛 4 | 🌐 ColdFusion | 📅 2024-02-03 - ColdFusion payment processing library makes plumbing e-commerce apps easy. Charging credit cards has never been easier. Inspired by Ruby's ActiveMerchant.
 * [UnderscoreCF](https://github.com/russplaysguitar/UnderscoreCF) ⭐ 90 | 🐛 15 | 🌐 ColdFusion | 📅 2017-10-06 - An UnderscoreJS port for Coldfusion. Functional programming library.
 * [JavaLoader](https://github.com/markmandel/JavaLoader) ⭐ 62 | 🐛 5 | 🌐 ColdFusion | 📅 2017-03-28 - JavaLoader is a library that has been built to ease the use, development and integration of Java within ColdFusion applications.
@@ -83,7 +83,7 @@ Pull requests very welcome.
 
 ## Editors
 
-* [IntelliJ Idea](http://www.jetbrains.com/idea/) - Java IDE, CFML Support available via [plugin](https://github.com/JetBrains/intellij-plugins/tree/master/CFML) ⭐ 2,279 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-30
+* [IntelliJ Idea](http://www.jetbrains.com/idea/) - Java IDE, CFML Support available via [plugin](https://github.com/JetBrains/intellij-plugins/tree/master/CFML) ⭐ 2,279 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-02
 * [CFML Package for Sublime Text 3](https://github.com/jcberquist/sublimetext-cfml) ⭐ 113 | 🐛 20 | 🌐 Python | 📅 2026-10-13 - CFML syntax highlighting as well as function and tag completions for [Sublime Text 3](http://www.sublimetext.com)
 * [CFML Language for Atom](https://github.com/atuttle/atom-language-cfml) ⭐ 37 | 🐛 12 | 🌐 JavaScript | 📅 2018-10-24 - CFML Language plugin for [Atom](https://atom.io/)
 * [TextMate](https://github.com/textmate/coldfusion.tmbundle) ⭐ 15 | 🐛 0 | 📅 2018-07-06 - [TextMate](http://macromates.com) support for ColdFusion
@@ -132,4 +132,4 @@ To the extent possible under law, [Sean Coyne](https://github.com/seancoyne/awes
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
